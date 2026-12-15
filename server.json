@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Bias-check reviews, score evidence, draft reviews, calibrate ratings, 9-box, cycle timeline.",
+  "name": "io.github.danielpanda19960118/mnc-review-mcp",
+  "packages": [
+    {
+      "identifier": "mnc-review-mcp-server",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "registryType": "npm",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "1.0.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/danielpanda19960118/mnc-review-mcp"
+  },
+  "title": "MNC Review Copilot",
+  "version": "1.0.0",
+  "websiteUrl": "https://mnc-review-demo.pages.dev"
+}
